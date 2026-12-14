@@ -30,3 +30,27 @@ GCD of -48 and 18 is 6
 - Works for any integers: positive, negative, or zero.
 - gcd(0, 0) is not defined, so the program prints "Invalid".
 - Accepts whole numbers only. Non-integer input will raise an error.
+
+ ## Sieve of Eratosthenes (`sieve.py`)
+
+Finds all primes up to n using the Sieve of Eratosthenes. The `sieve(n)` function returns the list of primes, and the program prints them with a count.
+
+### How to run
+
+```
+python sieve.py
+```
+
+### Sample run
+
+```
+Enter n: 30
+Primes up to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+Count: 10
+```
+
+### Notes and limitations
+
+- Works for any integer. For n < 2, it prints that there are no primes.
+- Accepts whole numbers only. Non-integer input will raise an error.
+- Uses a list of size n + 1, so very large values of n (hundreds of millions or more) need a lot of memory.
