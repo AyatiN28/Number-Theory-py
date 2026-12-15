@@ -54,3 +54,33 @@ Count: 10
 - Works for any integer. For n < 2, it prints that there are no primes.
 - Accepts whole numbers only. Non-integer input will raise an error.
 - Uses a list of size n + 1, so very large values of n (hundreds of millions or more) need a lot of memory.
+
+## Congruence Toolkit (`congruence.py`)
+
+A small menu-driven program for working with congruences. It can check whether a ≡ b (mod n), find a mod n along with its residue class, and solve linear congruences ax ≡ b (mod n) by trying every residue.
+
+### How to run
+
+```
+python congruence_toolkit.py
+```
+
+### Sample run
+
+```
+1. Check a ≡ b (mod n)
+2. Find a mod n
+3. Solve ax ≡ b (mod n)
+Enter choice: 3
+Enter a: 3
+Enter b: 6
+Enter n: 9
+3x ≡ 6 (mod 9): gcd(3, 9) = 3, solutions: 2, 5, 8 (3 solution/s)
+```
+
+### Notes and limitations
+
+- n must be a positive integer.
+- Solutions to ax ≡ b (mod n) are listed modulo n, one per residue class. There are gcd(a, n) of them if gcd(a, n) divides b, and none otherwise.
+- Option 3 uses brute force, so it is slow for very large n.
+- Accepts whole numbers only. Non-integer input will raise an error.
